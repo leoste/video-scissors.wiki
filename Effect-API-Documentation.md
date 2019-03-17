@@ -1,2 +1,4 @@
 ## Introduction
 ## Events
+## Classes
+## Functions

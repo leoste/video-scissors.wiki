@@ -9,3 +9,8 @@ After doing these steps the plugin should be able to be loaded into Video Scisso
 This event gets called whenever the plugin gets fully loaded
 ## Classes
 ## Attributes
+### EffectInfo(string id, string name, int[] version)
+This attribute is used to identify your plugin.
+**id**: The ID of your effect. It is usually your effect's name written in camel case (e.g. `my_effect`)
+**name**: This is the name of your plugin. This can be whatever you want.
+**version**: This is the version of your plugin. It is an integer array with a length of 3. It represents the `MAJOR`, `MINOR` and `PATCH` version values of your plugin. 

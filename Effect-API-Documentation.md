@@ -6,9 +6,9 @@ After doing these steps the plugin should be able to be loaded into Video Scisso
 
 ## Events
 Events are methods implemented from various interfaces
-### OnLoad()
+#### OnLoad()
 This event gets called whenever the plugin fully loads
-### OnUnload()
+#### OnUnload()
 This event gets called whenever the plugin gets unloaded (deleted)
 ## Classes
 ## Attributes

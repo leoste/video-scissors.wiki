@@ -6,7 +6,7 @@ After doing these steps the plugin should be able to be loaded into Video Scisso
 
 ## Events
 ### OnLoad()
-This event gets called whenever the plugin gets fully loaded
+This event gets called whenever the plugin fully loads
 ## Classes
 ## Attributes
 ### EffectInfo(string id, string name, int[] version)

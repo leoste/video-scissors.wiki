@@ -16,4 +16,7 @@ This event gets called whenever the plugin gets unloaded (deleted)
 This attribute is used to identify your plugin.
 1. **id**: The ID of your effect. It is usually your effect's name written in camel case (e.g. `my_effect`)
 2. **name**: This is the name of your plugin. This can be whatever you want.
-3. **version**: This is the version of your plugin. It is an integer array with a length of 3. It represents the `MAJOR`, `MINOR` and `PATCH` version values of your plugin. 
+3. **version**: This is the version of your plugin. It is an integer array with a length of 3. It represents the `MAJOR`, `MINOR` and `PATCH` version values of your plugin.
+## Interfaces
+### IPlugin
+Base plugin interface. Implements the following methods: `OnLoad()`, `OnUnload()`, `OnUpdate()`

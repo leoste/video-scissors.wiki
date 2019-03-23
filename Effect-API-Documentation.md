@@ -18,5 +18,5 @@ This attribute is used to identify your plugin.
 2. **name**: This is the name of your plugin. This can be whatever you want.
 3. **version**: This is the version of your plugin. It is an integer array with a length of 3. It represents the `MAJOR`, `MINOR` and `PATCH` version values of your plugin.
 ## Interfaces
-### IPlugin
-Base plugin interface. Implements the following methods: `OnLoad()`, `OnUnload()`, `OnUpdate()`
+### IEffect
+Base effect interface. Implements the following methods: `OnLoad()`, `OnUnload()`, `OnUpdate()`

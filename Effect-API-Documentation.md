@@ -5,6 +5,7 @@ To create a new custom effect, clone the repository somehwere and open the solut
 After doing these steps the plugin should be able to be loaded into Video Scissors.
 
 ## Events
+Events are methods implemented from various interfaces
 ### OnLoad()
 This event gets called whenever the plugin fully loads
 ### OnUnload()

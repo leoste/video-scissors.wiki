@@ -14,7 +14,7 @@ This is called whenever a frame the effect is attached to gets processed. This i
 #### void OnUnload()
 This event gets called whenever an effect gets unloaded (e.g. when the program shuts down or when you uninstall an effect)
 ## Classes
-#### Frame
+### Frame
 This class represents every frame object present on the timeline.
 ## Attributes
 #### EffectInfo(string id, string name, int[] version)

@@ -8,7 +8,7 @@ After doing these steps the plugin should be able to be loaded into Video Scisso
 Events are methods implemented from various interfaces
 #### OnLoad()
 This event gets called whenever a plugin fully loads
-### ProcessFrame()
+#### ProcessFrame()
 This is called whenever a frame the effect is attached to gets processed. This is used to modify the visual appearance of frames, therefore add effects.
 #### OnUnload()
 This event gets called whenever a plugin gets unloaded (deleted)

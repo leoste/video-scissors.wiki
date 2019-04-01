@@ -22,4 +22,4 @@ This attribute is used to identify your plugin.
 3. **version**: This is the version of your plugin. It is an integer array with a length of 3. It represents the `MAJOR`, `MINOR` and `PATCH` version values of your plugin.
 ## Interfaces
 #### IEffect
-Base effect interface. Implements the following methods: `OnLoad()`, `OnUnload()`, `OnUpdate()`
+Base effect interface. Implements the following methods: `OnLoad()`, `OnUnload()`, `ProcessFrame()`
